@@ -11,6 +11,53 @@
   <img src="https://skillicons.dev/icons?i=java,python,js,ts,react,html,css,docker,git,github,linux,postgres,vscode&theme=dark&perline=13" alt="skills">
 </p>
 
+<h3 align="center"><code>&gt; selected_work</code></h3>
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="projects/thelab.webp" alt="The Lab Perfumes" width="100%"><br>
+      <b>The Lab Perfumes</b><br>
+      <sub>Perfume house website · catalog, journal, 3D stockist map · React 19 + TanStack Start</sub><br>
+      <a href="https://thelab-chi.vercel.app"><img src="https://img.shields.io/badge/demo-live-E5383B?style=flat-square&labelColor=010409" alt="demo"></a>
+    </td>
+    <td width="50%" valign="top">
+      <img src="projects/orvetti.webp" alt="Orvetti" width="100%"><br>
+      <b>Orvetti</b><br>
+      <sub>Watch store with filters, cart and WhatsApp checkout · WebGL2 holographic panel</sub><br>
+      <a href="https://orvetti.vercel.app"><img src="https://img.shields.io/badge/demo-live-E5383B?style=flat-square&labelColor=010409" alt="demo"></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="projects/predialos.webp" alt="Predial OS 3D" width="100%"><br>
+      <b>Predial OS 3D</b><br>
+      <sub>Property-tax recovery platform for law firms in Colombia · FastAPI + PostgreSQL</sub><br>
+      <a href="https://predios3d.vercel.app"><img src="https://img.shields.io/badge/demo-live-E5383B?style=flat-square&labelColor=010409" alt="demo"></a>
+    </td>
+    <td width="50%" valign="top">
+      <img src="projects/gestor.webp" alt="Gestor Documental" width="100%"><br>
+      <b>Gestor Documental</b><br>
+      <sub>Search inside PDF, Word, Excel and PowerPoint files · FastAPI + PostgreSQL + Docker</sub><br>
+      <a href="https://github.com/Criminklurk/GestorDocumental"><img src="https://img.shields.io/badge/code-GitHub-E5383B?style=flat-square&labelColor=010409" alt="code"></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="projects/crimsondex.webp" alt="CrimsonDex" width="100%"><br>
+      <b>CrimsonDex</b><br>
+      <sub>Pokédex REST API · Spring Boot, JWT, hexagonal architecture</sub><br>
+      <a href="https://github.com/Criminklurk/Pokedex.API"><img src="https://img.shields.io/badge/code-GitHub-E5383B?style=flat-square&labelColor=010409" alt="code"></a> <a href="https://github.com/Criminklurk/Pokedex.Web"><img src="https://img.shields.io/badge/design-mockups-E5383B?style=flat-square&labelColor=010409" alt="code"></a>
+    </td>
+    <td width="50%" valign="top">
+      <img src="projects/livechat.png" alt="LiveChat" width="100%"><br>
+      <b>LiveChat</b><br>
+      <sub>Real-time WebSocket chat with Prometheus, Grafana, Zipkin and ELK</sub><br>
+      <a href="https://github.com/Criminklurk/LiveChat.Server"><img src="https://img.shields.io/badge/code-GitHub-E5383B?style=flat-square&labelColor=010409" alt="code"></a> <a href="https://github.com/Criminklurk/LiveChat.Client"><img src="https://img.shields.io/badge/client-GitHub-E5383B?style=flat-square&labelColor=010409" alt="code"></a>
+    </td>
+  </tr>
+</table>
+
 <p align="center">
   <img src="https://raw.githubusercontent.com/Criminklurk/Criminklurk/output/snake.svg" alt="snake" width="100%">
 </p>
