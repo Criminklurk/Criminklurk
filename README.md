@@ -44,10 +44,10 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <img src="projects/crimsondex.webp" alt="CrimsonDex" width="100%"><br>
-      <b>CrimsonDex</b><br>
-      <sub>Pokédex REST API · Spring Boot, JWT, hexagonal architecture</sub><br>
-      <a href="https://github.com/Criminklurk/Pokedex.API"><img src="https://img.shields.io/badge/code-GitHub-E5383B?style=flat-square&labelColor=010409" alt="code"></a> <a href="https://github.com/Criminklurk/Pokedex.Web"><img src="https://img.shields.io/badge/design-mockups-E5383B?style=flat-square&labelColor=010409" alt="code"></a>
+      <img src="projects/techcup.webp" alt="TechCup" width="100%"><br>
+      <b>TechCup 2026</b><br>
+      <sub>Team project · football tournament platform for the Systems Engineering school · microservices (Spring Boot) + React 19</sub><br>
+      <a href="https://github.com/TECH-CUP-2026-INT"><img src="https://img.shields.io/badge/code-organization-E5383B?style=flat-square&labelColor=010409" alt="code"></a> <a href="https://tech-cup-2026-int.github.io/TECH-CUP-2026-Docs/"><img src="https://img.shields.io/badge/docs-MkDocs-E5383B?style=flat-square&labelColor=010409" alt="docs"></a>
     </td>
     <td width="50%" valign="top">
       <img src="projects/livechat.png" alt="LiveChat" width="100%"><br>
