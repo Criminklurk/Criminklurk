@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=java,python,js,ts,react,html,css,docker,git,github,linux,postgres,vscode&theme=dark&perline=13" alt="skills">
+  <img src="https://skillicons.dev/icons?i=java,spring,maven,python,fastapi,js,ts,react,vite,tailwind,html,css,postgres,docker,prometheus,grafana,git,github,linux,vscode&theme=dark&perline=10" alt="skills">
 </p>
 
 <h3 align="center"><code>&gt; selected_work</code></h3>
