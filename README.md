@@ -19,13 +19,13 @@
       <img src="projects/thelab.webp" alt="The Lab Perfumes" width="100%"><br>
       <b>The Lab Perfumes</b><br>
       <sub>Perfume house website · catalog, journal, 3D stockist map · React 19 + TanStack Start</sub><br>
-      <a href="https://thelab-chi.vercel.app"><img src="https://img.shields.io/badge/demo-live-E5383B?style=flat-square&labelColor=010409" alt="demo"></a>
+      <a href="https://thelab-chi.vercel.app"><img src="https://img.shields.io/badge/preview-in%20progress-E5383B?style=flat-square&labelColor=010409" alt="preview"></a>
     </td>
     <td width="50%" valign="top">
       <img src="projects/orvetti.webp" alt="Orvetti" width="100%"><br>
       <b>Orvetti</b><br>
       <sub>Watch store with filters, cart and WhatsApp checkout · WebGL2 holographic panel</sub><br>
-      <a href="https://orvetti.vercel.app"><img src="https://img.shields.io/badge/demo-live-E5383B?style=flat-square&labelColor=010409" alt="demo"></a>
+      <a href="https://orvetti.vercel.app"><img src="https://img.shields.io/badge/preview-in%20progress-E5383B?style=flat-square&labelColor=010409" alt="preview"></a>
     </td>
   </tr>
   <tr>
@@ -33,7 +33,7 @@
       <img src="projects/predialos.webp" alt="Predial OS 3D" width="100%"><br>
       <b>Predial OS 3D</b><br>
       <sub>Property-tax recovery platform for law firms in Colombia · FastAPI + PostgreSQL</sub><br>
-      <a href="https://predios3d.vercel.app"><img src="https://img.shields.io/badge/demo-live-E5383B?style=flat-square&labelColor=010409" alt="demo"></a>
+      <a href="https://predios3d.vercel.app"><img src="https://img.shields.io/badge/preview-in%20progress-E5383B?style=flat-square&labelColor=010409" alt="preview"></a>
     </td>
     <td width="50%" valign="top">
       <img src="projects/gestor.webp" alt="Gestor Documental" width="100%"><br>
